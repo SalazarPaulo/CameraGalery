@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">SEMESTRAL</string>
+    <string name="btnCamara">TOMAR</string>
+    <string name="btnGaleria">VER GALERIA </string>
+    <string name="integrantes">Integrantes\n</string>
+    <string name="grupo_txt">Grupo</string>
+    <string name="grupo">1IL-142</string>
+    <string name="nombres">
+        Davis, Viviana 3-750-919
+        \nGonzalez, Joana 3-750-2102
+        \nLorenzo, Karen 8-987-1459
+        \nHincapie, Juan E-8-193744
+        \nSalazar, Pedro 8-937-444</string>
+
+    <string name="lineasUTP">
+
+    SEMESTRAL</string>
+
+    <string name="btnIniciar">INICIAR</string>
+
+    <string name="tvFechaCreacion">FechaCreacion:</string>
+    <string name="tvTitulo">Título:</string>
+    <string name="tvNumeroFoto">N# </string>
+    <string name="tvFecha">Fecha:</string>
+    <string name="btnEliminar">ELIMINAR</string>
+    <string name="btnGuardar">GUARDAR FOTO</string>
+    <string name="btnRegresar">REGRESAR</string>
+
+
+</resources>

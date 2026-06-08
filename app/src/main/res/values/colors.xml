@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FF9C27B0</color> <!-- Morado vibrante -->
+    <color name="purple_500">#FF673AB7</color> <!-- Morado oscuro -->
+    <color name="purple_700">#FF512DA8</color> <!-- Morado profundo -->
+    <color name="teal_200">#FF00BCD4</color> <!-- Azul vibrante -->
+    <color name="teal_700">#FF0097A7</color> <!-- Azul oscuro -->
+    <color name="black">#FF2E2E2E</color> <!-- Negro más tenue -->
+    <color name="white">#FFF5F5F5</color> <!-- Blanco más suave -->
+    <color name="primary">#FF8BC34A</color> <!-- Verde primario -->
+    <color name="secondary">#FFFF5722</color> <!-- Naranja -->
+</resources>
